@@ -1,0 +1,22 @@
+Superf├¡cies [
+  [ 'header', 'rgb(241, 237, 208)', '10.27' ],
+  [ 'reflection-side', 'rgb(205, 233, 202)', '10.88' ],
+  [ 'about', 'rgb(241, 237, 208)', '10.27' ],
+  [ 'care', 'rgb(205, 233, 202)', '9.31' ],
+  [ 'cover', 'rgb(241, 237, 208)', '12.00' ],
+  [ 'cover', 'rgb(250, 251, 227)', '13.50' ],
+  [ 'cover', 'rgb(205, 233, 202)', '10.88' ],
+  [ 'faq', 'rgb(241, 237, 208)', '10.27' ],
+  [ 'closing', 'rgb(205, 233, 202)', '10.88' ],
+  [ 'back-cover', 'rgb(241, 237, 208)', '10.27' ]
+]
+Largura {"w":320,"overflow":0,"heading":"Nem sempre ├® f├ícil colocar em palavras o que sentimos.","cta":565,"hero":957,"image":1024,"menu":"grid","fonts":["Bricolage Grotesque","Bricolage Grotesque","Bricolage Grotesque","Montserrat","Montserrat","Pacifico","Raleway"]}
+Largura {"w":390,"overflow":0,"heading":"Nem sempre ├® f├ícil colocar em palavras o que sentimos.","cta":459,"hero":909,"image":1024,"menu":"grid","fonts":["Bricolage Grotesque","Bricolage Grotesque","Bricolage Grotesque","Montserrat","Montserrat","Pacifico","Raleway"]}
+Largura {"w":430,"overflow":0,"heading":"Nem sempre ├® f├ícil colocar em palavras o que sentimos.","cta":470,"hero":953,"image":1024,"menu":"grid","fonts":["Bricolage Grotesque","Bricolage Grotesque","Bricolage Grotesque","Montserrat","Montserrat","Pacifico","Raleway"]}
+Largura {"w":768,"overflow":0,"heading":"Nem sempre ├® f├ícil colocar em palavras o que sentimos.","cta":580,"hero":741,"image":1024,"menu":"grid","fonts":["Bricolage Grotesque","Bricolage Grotesque","Bricolage Grotesque","Montserrat","Montserrat","Pacifico","Raleway"]}
+Largura {"w":1024,"overflow":0,"heading":"Nem sempre ├® f├ícil colocar em palavras o que sentimos.","cta":513,"hero":674,"image":1024,"menu":"none","fonts":["Bricolage Grotesque","Bricolage Grotesque","Bricolage Grotesque","Montserrat","Montserrat","Pacifico","Raleway"]}
+Largura {"w":1366,"overflow":0,"heading":"Nem sempre ├® f├ícil colocar em palavras o que sentimos.","cta":610,"hero":737,"image":1024,"menu":"none","fonts":["Bricolage Grotesque","Bricolage Grotesque","Bricolage Grotesque","Montserrat","Montserrat","Pacifico","Raleway"]}
+Largura {"w":1440,"overflow":0,"heading":"Nem sempre ├® f├ícil colocar em palavras o que sentimos.","cta":652,"hero":796,"image":1024,"menu":"none","fonts":["Bricolage Grotesque","Bricolage Grotesque","Bricolage Grotesque","Montserrat","Montserrat","Pacifico","Raleway"]}
+Largura {"w":1920,"overflow":0,"heading":"Nem sempre ├® f├ícil colocar em palavras o que sentimos.","cta":669,"hero":799,"image":1024,"menu":"none","fonts":["Bricolage Grotesque","Bricolage Grotesque","Bricolage Grotesque","Montserrat","Montserrat","Pacifico","Raleway"]}
+Intera├º├Áes passaram. Fontes HTTP: [[200,"FwZY7-Qmy14u9lezJ-6H6Mk.woff2"],[200,"JTUSjIg1_i6t8kCHKm459Wlhyw.woff2"],[200,"3y9K6as8bTXq_nANBjzKo3IeZx8z6up5BeSl9D4dj_x9PpZBMlGIInE.woff2"],[200,"1Ptug8zYS_SKggPNyC0ITw.woff2"]]
+Console: []
